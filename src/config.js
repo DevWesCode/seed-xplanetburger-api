@@ -1,4 +1,5 @@
 export const config = {
-  userToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImZkYzgwMzllLTA2ZjAtNGMyYi1iYmMwLWE1ZWNjZDE1OWQ4MCIsIm5hbWUiOiJSb2RvbGZvIiwiaWF0IjoxNzIxMzMzMjY2LCJleHAiOjE3MjE3NjUyNjZ9.Qt9jFtmU8RqLuV2chAdAoqWsssXxBQSo226Ohrq8FS8',
-  apiUrl: 'http://localhost:3001'
-}
+  userToken:
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlMGQ5MDcxLWE1N2MtNDE0Zi05YmY3LTFlNTIxYTRlYmJlNSIsIm5hbWUiOiJXZXNsZXkiLCJpYXQiOjE3NTUwMDU1OTMsImV4cCI6MTc1NTQzNzU5M30.y-BMKTd-EA15q1P9gyEXcNTwfp03GZRsaRRvOV5Y6vo",
+  apiUrl: "http://localhost:3001",
+};
